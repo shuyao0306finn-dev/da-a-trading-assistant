@@ -1,0 +1,18 @@
+[project]
+name = "a-share-discipline-assistant"
+version = "0.1.0"
+description = "A股智能投研与交易纪律助手后端"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.34",
+  "pandas>=2.2",
+  "numpy>=2.2",
+  "SQLAlchemy>=2.0",
+  "pydantic>=2.10",
+  "python-dotenv>=1.0",
+  "akshare>=1.15",
+]
+
+[tool.ruff]
+line-length = 100
